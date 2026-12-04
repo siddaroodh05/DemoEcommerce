@@ -10,6 +10,8 @@ import java.util.List;
 @Repository
 public interface Productrepository extends JpaRepository<Product,Integer> {
 
+    List<Product> findByNameContainingIgnoreCase(String name);
+
     @Query(value = "SELECT * FROM unknown_table", nativeQuery = true)
     List<Object[]> simulateDatabaseError();
 

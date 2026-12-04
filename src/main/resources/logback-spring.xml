@@ -21,7 +21,7 @@
         <encoder class="net.logstash.logback.encoder.LogstashEncoder">
             <includeMdcKeyName>request_id</includeMdcKeyName>
             <customFields>
-                {"service":"E-commerce","applicationId":"bcf9a8bf-d1f2-4516-af7b-fa2ae9db413b"}
+                {"service":"E-commerce","applicationId":"cc117737-bf3d-44b7-ad52-d5ad5c2ee188"}
             </customFields>
         </encoder>
 
